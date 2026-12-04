@@ -6,13 +6,13 @@ require (
 	github.com/ekristen/libnuke v1.3.0
 	github.com/minio/minio-go/v7 v7.4.1
 	github.com/sirupsen/logrus v1.10.2
-	github.com/stackitcloud/stackit-sdk-go/core v0.27.1
-	github.com/stackitcloud/stackit-sdk-go/services/dns v0.26.0
-	github.com/stackitcloud/stackit-sdk-go/services/git v0.16.0
-	github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.0
-	github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.0
-	github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.13.0
-	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.0
+	github.com/stackitcloud/stackit-sdk-go/core v0.27.2
+	github.com/stackitcloud/stackit-sdk-go/services/dns v0.26.1
+	github.com/stackitcloud/stackit-sdk-go/services/git v0.16.1
+	github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.1
+	github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.1
+	github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.0
+	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.1
 	github.com/urfave/cli/v3 v3.14.0
 	gopkg.in/yaml.v3 v3.0.1
 )
@@ -21,7 +21,7 @@ require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/dustin/go-humanize v1.0.1 // indirect
 	github.com/fatih/color v1.19.0 // indirect
-	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
+	github.com/golang-jwt/jwt/v5 v5.4.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/klauspost/compress v1.19.2 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.0 // indirect
