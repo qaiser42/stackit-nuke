@@ -60,6 +60,8 @@ github.com/stackitcloud/stackit-sdk-go/services/dns v0.26.1 h1:hgxHgH0tayqyjs0mg
 github.com/stackitcloud/stackit-sdk-go/services/dns v0.26.1/go.mod h1:e878OZb6rVomEXHvwIRRTBGctE3MQEGc94GZIV2IHSk=
 github.com/stackitcloud/stackit-sdk-go/services/dns v0.26.2 h1:NHnmd0stC8q3+odZJCCmNh9rf/s3rn7DsEkdmCwvI0I=
 github.com/stackitcloud/stackit-sdk-go/services/dns v0.26.2/go.mod h1:RB/Iq7H9mme7qnRVWzYOtP86NLSvPzkCOteuniuin6g=
+github.com/stackitcloud/stackit-sdk-go/services/dns v0.26.3 h1:0BbjMmrj71bVWqTvcD/btjg7/lYT5DYPcHtrqr2zRqA=
+github.com/stackitcloud/stackit-sdk-go/services/dns v0.26.3/go.mod h1:RB/Iq7H9mme7qnRVWzYOtP86NLSvPzkCOteuniuin6g=
 github.com/stackitcloud/stackit-sdk-go/services/git v0.15.0 h1:yQq0J3nhfQ2V9yLhkYFLQ7sH02WoZvwWnBsILpwinzI=
 github.com/stackitcloud/stackit-sdk-go/services/git v0.15.0/go.mod h1:om68OYj0xYfMuSLEP4v/bg/kgqcFS6xDVApZXHlWr5E=
 github.com/stackitcloud/stackit-sdk-go/services/git v0.16.0 h1:M75DCyPbTzTx4mPdIkBvOVE3/6Eda0rp8xLm40d02qc=
@@ -68,6 +70,8 @@ github.com/stackitcloud/stackit-sdk-go/services/git v0.16.1 h1:qHGUi9ZL34uG3b2KF
 github.com/stackitcloud/stackit-sdk-go/services/git v0.16.1/go.mod h1:R6YpT/dCm0voFEQ6pb1zqmTOfgLdZD4kdv3vnjcncrc=
 github.com/stackitcloud/stackit-sdk-go/services/git v0.16.2 h1:CmpiINfk1mtZqrs2JV2EvMdwlMSDJMzH+0KHl98YXno=
 github.com/stackitcloud/stackit-sdk-go/services/git v0.16.2/go.mod h1:wXNujs4FwXUTjIghF6kdiM1FVI7FScOClSftitI07qU=
+github.com/stackitcloud/stackit-sdk-go/services/git v0.16.3 h1:Y0OolNGPYiXsV+gnmwUo9ytjd6kPuaye8QmHBcAkqp0=
+github.com/stackitcloud/stackit-sdk-go/services/git v0.16.3/go.mod h1:wXNujs4FwXUTjIghF6kdiM1FVI7FScOClSftitI07qU=
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.15.1 h1:5D0ABveu3SZyB7DBkVJcCSS4fr1TiMmfdJA98TgDn/o=
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.15.1/go.mod h1:o6Mt/ZUB/3qvIwtu4B57m9IlyaUxAFS2Tu5XImiZxCE=
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.0 h1:SAsEEcTJYM4kkhK6cejOYxfpCx3RiVNumhRO9D4/lwI=
@@ -76,6 +80,8 @@ github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.1 h1:iFqJmMagYgNKlWx3
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.1/go.mod h1:ednevNqYcWgMVLUmIwnOu1VEPBLtZcvzHgvSXDSOS4w=
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.2 h1:U2ktj/FfvagowJDTtGh8S/Wn7zwp97Dxh9SRneoRSVs=
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.2/go.mod h1:IlKso6K6Rfh+mcep8glSZeyb35xCXL4loGuy2689nK0=
+github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.3 h1:iQZbz3YYBNYkfQT8ZdJf1ZoIvDGBKjgBQWhcxEOKl5o=
+github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.3/go.mod h1:IlKso6K6Rfh+mcep8glSZeyb35xCXL4loGuy2689nK0=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.0 h1:LFpdvASJnTv5Y/PEfwgK0pn7ixXLgcUmLt2cRTg979g=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.0/go.mod h1:GpFHOEVEq+Pog9dWPMvGeF4mEvB+MVLIRh3/jB1isUI=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.1 h1:tzEwBW7zjF9/jV/HxzVAHj6mj5pOjp82if8cn+gkgeM=
@@ -88,12 +94,16 @@ github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.0 h1:3vN0ugf
 github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.0/go.mod h1:DizNokNz34h5AFHgryoQlDtKtkTf/EJjozusxs0zqh8=
 github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.1 h1:IQK2Wkag1UkhFVLJdKxOGBiAl8UMusac3Zz8b8cs1S0=
 github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.1/go.mod h1:L1d8BokR2gHeq6PCe/BP8Pz/2IUVbjsKGX1bK23wuC0=
+github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.2 h1:hsvJXhV0tARGCgI/wYryVbeximXlDlMTqBXt5jomfqk=
+github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.2/go.mod h1:L1d8BokR2gHeq6PCe/BP8Pz/2IUVbjsKGX1bK23wuC0=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.0 h1:bWeC7GzQP/IddeO2FesXxRmRrkgVClU2YYaSz099nqk=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.0/go.mod h1:wOyEouBvYDu/5NMx//fJcRNlwWBspLod6aTVIRSj8jg=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.1 h1:BhjBTs6dxalVendykFtgosI80+YdDWvMiFWyvLrgfZA=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.1/go.mod h1:sYmYHpekZbfImMjguMK0BOr/eGU0NMDbAY9+rSlwjGM=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.2 h1:+BrdKGDFHRtcW0SrDQdecandtdj+UW56g+rTocvQ2vY=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.2/go.mod h1:wxMj0aNtUk6+9QyMgRg2mNzRZGf+OGCJVs5Pa9i8Rxo=
+github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.3 h1:gJllVdMwBRfH8SE424GWOkAYGtHyVIA03+UCBLvgsrc=
+github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.3/go.mod h1:wxMj0aNtUk6+9QyMgRg2mNzRZGf+OGCJVs5Pa9i8Rxo=
 github.com/stevenle/topsort v0.2.0 h1:LLWgtp34HPX6/RBDRS0kElVxGOTzGBLI1lSAa5Lb46k=
 github.com/stevenle/topsort v0.2.0/go.mod h1:ck2WG2/ZrOr6dLApQ/5Xrqy5wv3T0qhKYWE7r9tkibc=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
