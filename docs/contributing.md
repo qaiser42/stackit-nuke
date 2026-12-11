@@ -11,7 +11,7 @@ make build
 ./stackit-nuke --version
 ```
 
-Requires Go 1.26+.
+Requires Go 1.27.4+.
 
 ## Adding a new resource type
 
@@ -21,7 +21,7 @@ Requires Go 1.26+.
    - struct embedding `*BaseResource`
    - `Remove(ctx) error`, `Properties() types.Properties`, `String() string`
    - sibling `<Name>Lister` with `List(ctx, opts any) ([]resource.Resource, error)`
-3. Use the STACKIT SDK service package that owns the resource (`github.com/stackitcloud/stackit-sdk-go/services/<svc>`). Build the client from `opts.(*stackit.ListerOpts).Credentials.SDKConfigForRegion(opts.Region)`.
+3. Use the STACKIT SDK service package that owns the resource (`github.com/stackitcloud/stackit-sdk-go/services/<svc>`). Build the client with `<svc>.NewAPIClient(stackitConfigOpts(opts)...)` and pass `opts.Region` to each SDK call. Do not use `stackitconfig.WithRegion` — newer STACKIT clients reject it.
 4. Add a docs page under `docs/resources/` and a nav entry in `mkdocs.yml`.
 5. Add a test alongside the file (table-driven, mock the SDK client).
 

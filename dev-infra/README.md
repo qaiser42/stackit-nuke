@@ -21,7 +21,7 @@ The provider has no volume snapshot resource; create one by hand (see below) to 
 ## Prerequisites
 
 - Pulumi CLI (`brew install pulumi`)
-- Go 1.23+
+- Go 1.27.4+
 - A STACKIT service-account key — same one `stackit-nuke` uses
 
 ## One-time setup
