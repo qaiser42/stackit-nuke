@@ -82,6 +82,8 @@ github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.2 h1:U2ktj/FfvagowJDT
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.2/go.mod h1:IlKso6K6Rfh+mcep8glSZeyb35xCXL4loGuy2689nK0=
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.3 h1:iQZbz3YYBNYkfQT8ZdJf1ZoIvDGBKjgBQWhcxEOKl5o=
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.3/go.mod h1:IlKso6K6Rfh+mcep8glSZeyb35xCXL4loGuy2689nK0=
+github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.4 h1:gmFTN9Gn/EVlJpZmmK4sR4Qck/HFbn80ny7rS60BKfg=
+github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.4/go.mod h1:ls275Sew3qXlnH9J02ft5Ui3FsLg55SQiyp7cvj2J18=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.0 h1:LFpdvASJnTv5Y/PEfwgK0pn7ixXLgcUmLt2cRTg979g=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.0/go.mod h1:GpFHOEVEq+Pog9dWPMvGeF4mEvB+MVLIRh3/jB1isUI=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.1 h1:tzEwBW7zjF9/jV/HxzVAHj6mj5pOjp82if8cn+gkgeM=
@@ -96,6 +98,8 @@ github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.1 h1:IQK2Wka
 github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.1/go.mod h1:L1d8BokR2gHeq6PCe/BP8Pz/2IUVbjsKGX1bK23wuC0=
 github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.2 h1:hsvJXhV0tARGCgI/wYryVbeximXlDlMTqBXt5jomfqk=
 github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.14.2/go.mod h1:L1d8BokR2gHeq6PCe/BP8Pz/2IUVbjsKGX1bK23wuC0=
+github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.15.0 h1:nmljq/b9u2qm9NLLkD/nngkBc46HJShCIejvSz1sHLE=
+github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.15.0/go.mod h1:L1d8BokR2gHeq6PCe/BP8Pz/2IUVbjsKGX1bK23wuC0=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.0 h1:bWeC7GzQP/IddeO2FesXxRmRrkgVClU2YYaSz099nqk=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.0/go.mod h1:wOyEouBvYDu/5NMx//fJcRNlwWBspLod6aTVIRSj8jg=
 github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.1 h1:BhjBTs6dxalVendykFtgosI80+YdDWvMiFWyvLrgfZA=
