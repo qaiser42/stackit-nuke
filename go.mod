@@ -13,7 +13,7 @@ require (
 	github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.2
 	github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.15.0
 	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.3
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
