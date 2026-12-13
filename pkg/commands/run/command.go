@@ -46,19 +46,12 @@ func execute(ctx context.Context, c *cli.Command) error {
 	}
 
 	// Refuse to run without an explicit project allow-list. config.New already
-	// enforces this — the nil check is belt-and-suspenders.
-	if len(parsedConfig.ProjectIDs) == 0 {
-		return fmt.Errorf("project-ids must be set in config")
+	// enforces this — the check in narrowProjectIDs is belt-and-suspenders.
+	projectIDs, err := narrowProjectIDs(parsedConfig.ProjectIDs, c.StringSlice("project-id"))
+	if err != nil {
+		return err
 	}
-	if len(c.StringSlice("project-id")) > 0 {
-		// Caller may narrow further but never widen.
-		for _, p := range c.StringSlice("project-id") {
-			if !slices.Contains(parsedConfig.ProjectIDs, p) {
-				return fmt.Errorf("project %q not in config project-ids allow-list", p)
-			}
-		}
-		parsedConfig.ProjectIDs = c.StringSlice("project-id")
-	}
+	parsedConfig.ProjectIDs = projectIDs
 
 	params := &libnuke.Parameters{
 		Force:      c.Bool("no-prompt"),
@@ -159,6 +152,24 @@ func firstNonEmpty(vals ...string) string {
 		}
 	}
 	return ""
+}
+
+// narrowProjectIDs applies --project-id to the config allow-list: requested IDs
+// may narrow the allow-list but never widen it. An empty allow-list is always
+// rejected; empty requested returns allowed unchanged.
+func narrowProjectIDs(allowed, requested []string) ([]string, error) {
+	if len(allowed) == 0 {
+		return nil, fmt.Errorf("project-ids must be set in config")
+	}
+	if len(requested) == 0 {
+		return allowed, nil
+	}
+	for _, p := range requested {
+		if !slices.Contains(allowed, p) {
+			return nil, fmt.Errorf("project %q not in config project-ids allow-list", p)
+		}
+	}
+	return requested, nil
 }
 
 func init() {
