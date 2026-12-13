@@ -13,7 +13,7 @@ make build
 make test
 ```
 
-Requires Go 1.25+.
+Requires Go 1.27.4+.
 
 ## Adding a new resource
 

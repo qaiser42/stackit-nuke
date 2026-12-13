@@ -228,7 +228,7 @@ make snapshot     # goreleaser --snapshot
 make docs-serve   # mkdocs at localhost:8000
 ```
 
-Requires Go 1.25+.
+Requires Go 1.27.4+.
 
 ### Throwaway test infrastructure
 
