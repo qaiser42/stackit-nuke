@@ -9,7 +9,7 @@ require (
 	github.com/stackitcloud/stackit-sdk-go/core v0.27.2
 	github.com/stackitcloud/stackit-sdk-go/services/dns v0.26.3
 	github.com/stackitcloud/stackit-sdk-go/services/git v0.16.3
-	github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.4
+	github.com/stackitcloud/stackit-sdk-go/services/iaas v1.17.0
 	github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.2
 	github.com/stackitcloud/stackit-sdk-go/services/objectstorage v1.15.0
 	github.com/stackitcloud/stackit-sdk-go/services/postgresflex v1.16.3
