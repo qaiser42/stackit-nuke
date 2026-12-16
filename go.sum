@@ -84,6 +84,8 @@ github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.3 h1:iQZbz3YYBNYkfQT8
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.3/go.mod h1:IlKso6K6Rfh+mcep8glSZeyb35xCXL4loGuy2689nK0=
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.4 h1:gmFTN9Gn/EVlJpZmmK4sR4Qck/HFbn80ny7rS60BKfg=
 github.com/stackitcloud/stackit-sdk-go/services/iaas v1.16.4/go.mod h1:ls275Sew3qXlnH9J02ft5Ui3FsLg55SQiyp7cvj2J18=
+github.com/stackitcloud/stackit-sdk-go/services/iaas v1.17.0 h1:2KvFpXbAw+ZzbYC9NbaRKAroFxjNMgRdWhpR7tLfqzo=
+github.com/stackitcloud/stackit-sdk-go/services/iaas v1.17.0/go.mod h1:ls275Sew3qXlnH9J02ft5Ui3FsLg55SQiyp7cvj2J18=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.0 h1:LFpdvASJnTv5Y/PEfwgK0pn7ixXLgcUmLt2cRTg979g=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.0/go.mod h1:GpFHOEVEq+Pog9dWPMvGeF4mEvB+MVLIRh3/jB1isUI=
 github.com/stackitcloud/stackit-sdk-go/services/mariadb v1.4.1 h1:tzEwBW7zjF9/jV/HxzVAHj6mj5pOjp82if8cn+gkgeM=
