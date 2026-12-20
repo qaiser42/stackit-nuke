@@ -3,7 +3,7 @@ module stackit-nuke-dev-infra
 go 1.27.5
 
 require (
-	github.com/pulumi/pulumi/sdk/v3 v3.281.0
+	github.com/pulumi/pulumi/sdk/v3 v3.282.0
 	github.com/stackitcloud/pulumi-stackit/sdk v0.0.0-20261028083616-4ee7ac4d7806
 )
 
